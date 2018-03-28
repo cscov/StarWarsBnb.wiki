@@ -7,6 +7,15 @@
   * MainPage (all other Components are rendered inside here)
   * Footer
 
-## SessionForm
+## Session Form
 * SessionFormModalContainer
- * SessionFormModal
+  *  SessionFormModal
+
+## Spots
+* SpotsCategoriesContainer
+  * SpotsCategories
+* Upsell
+* SpotsIndexContainer
+  * SpotsIndex
+* SpotsListItemContainer
+  * SpotsListItem
