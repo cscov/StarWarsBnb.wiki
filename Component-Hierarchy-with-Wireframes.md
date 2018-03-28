@@ -15,7 +15,19 @@
 * SpotsCategoriesContainer
   * SpotsCategories
 * Upsell
-* SpotsIndexContainer
+* SpotsIndexContainer (can be reused!)
   * SpotsIndex
 * SpotsListItemContainer
   * SpotsListItem
+
+## Bookings
+* BookingDetailsContainer
+  * BookingDetails
+* BookingFormContainer
+  * BookingForm
+* ReviewsIndexContainer
+  * ReviewsIndex
+    * ReviewsListItem
+* SpotsIndexContainer(reused from Spots Component)
+  * SpotsIndex
+    * SpotListItem
