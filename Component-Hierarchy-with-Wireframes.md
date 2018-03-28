@@ -46,3 +46,8 @@
 * SpotsIndexContainer
   * SpotsIndex
     * SpotsListItem
+
+## Reviews (sub-component of Bookings)
+* ReviewsContainer
+  * ReviewsIndex
+    * ReviewListItem
