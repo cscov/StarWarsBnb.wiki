@@ -12,7 +12,7 @@
   *  SessionFormModal
 
 ## Spots
-* SpotsCategoriesContainer
+* SpotsCategoriesContainer (can be reused!)
   * SpotsCategories
 * Upsell
 * SpotsIndexContainer (can be reused!)
@@ -31,3 +31,17 @@
 * SpotsIndexContainer(reused from Spots Component)
   * SpotsIndex
     * SpotListItem
+
+## Spots Search
+* Search Bar
+### Spots Search - Empty
+* SpotsCategoriesContainer
+  * SpotsCategories
+* RecentSearchesContainer
+  * RecentSearches
+### Spots Search - Predictive Search
+* SpotsSearchCitiesContainer
+  * SpotsSearchCities
+### Search Results (same as Spots)
+* SpotsIndexContainer
+  * SpotsIndex
