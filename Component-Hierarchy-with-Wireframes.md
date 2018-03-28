@@ -1,4 +1,8 @@
 [< Home](https://github.com/cscov/StarWarsBnb/wiki)
 ***
 
-Component Hierarchy with Wireframes goes here
+## General
+* App
+  * NavBar
+  * MainPage (all other Components are rendered inside here)
+  * Footer
