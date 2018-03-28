@@ -7,9 +7,13 @@
   * MainPage (all other Components are rendered inside here)
   * Footer
 
+![general structure](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/general.png)
+
 ## Session Form
 * SessionFormModalContainer
   *  SessionFormModal
+
+![session form](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/sessionform.png)
 
 ## Spots
 * SpotsCategoriesContainer (can be reused!)
@@ -19,6 +23,8 @@
   * SpotsIndex
 * SpotsListItemContainer
   * SpotsListItem
+
+![Spots](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/spots.png)
 
 ## Bookings
 * BookingDetailsContainer
@@ -32,6 +38,8 @@
   * SpotsIndex
     * SpotListItem
 
+![Bookings](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/bookings.png)
+
 ## Spots Search
 * Search Bar
 ### Spots Search - Empty
@@ -39,6 +47,9 @@
   * SpotsCategories
 * RecentSearchesContainer
   * RecentSearches
+
+![empty search bar](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/spots_search_-_empty.png)
+
 ### Spots Search - Predictive Search
 * SpotsSearchCitiesContainer
   * SpotsSearchCities
@@ -47,7 +58,11 @@
   * SpotsIndex
     * SpotsListItem
 
+![predictive search](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/spots_search_-_predictive.png)
+
 ## Reviews (sub-component of Bookings)
 * ReviewsContainer
   * ReviewsIndex
     * ReviewListItem
+
+![reviews](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/reviews.png)
