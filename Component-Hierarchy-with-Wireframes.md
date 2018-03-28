@@ -45,3 +45,4 @@
 ### Search Results (same as Spots)
 * SpotsIndexContainer
   * SpotsIndex
+    * SpotsListItem
