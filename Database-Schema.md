@@ -1,4 +1,10 @@
 [< Home](https://github.com/cscov/StarWarsBnb/wiki)
 ***
 
-Database Schema goes here
+## users
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| :-----:|
+| id      | integer | primary key, not null |
+| email_address | string | not null |
+| password_digest | string | not null, unique |
+| session_token | string | not null |
