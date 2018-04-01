@@ -1,5 +1,7 @@
 Welcome to the StarWarsBnb wiki!
 
+ [Link to the live site (doesn't work yet)]
+
 ## Wiki Links
 * [MVP List](https://github.com/cscov/StarWarsBnb/wiki/MVP-List)
 * [Database Schema](https://github.com/cscov/StarWarsBnb/wiki/Database-Schema)
