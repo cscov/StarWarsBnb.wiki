@@ -75,6 +75,7 @@
 | superhost | boolean | not null |
 | planet_description | text | not null |
 | getting_around | text | not null |
+| address | string | not null |
 
 ### Associations
 * Belongs to a host through the foreign key `host_id`
@@ -145,7 +146,6 @@
 | check_in | date | not null |
 | check_out | date | not null |
 | lock_instructions | text |  |
-| address | string | not null |
 | total_cost | integer | not null |
 | directions | text | not null |
 | house_manual | text | not null |
