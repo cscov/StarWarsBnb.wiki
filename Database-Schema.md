@@ -16,12 +16,14 @@
 | verified | boolean | |
 | bio | text | not null |
 | city | string | not null |
+| avatar | string | not null |
+| phone_number | string | not null |
 
 ### Associations
 * Can have many bookings
 * Can have many reviews
 * Can have many spots
-### Indexes
+### Indices
 * id
 ***
 ## spots
@@ -74,8 +76,100 @@
 | superhost | boolean | not null |
 | city_description | text | not null |
 | getting_around | text | not null |
-| cohost_id | integer |  |
 
 ### Associations
-* belongs to a host through the foreign key `host_id`
-* belongs to a co-host through the foreign key `cohost_id`
+* Belongs to a host through the foreign key `host_id`
+* Has many photos through spot_photos table
+* Has many co-hosts through cohosts table
+* Has many bookings
+* Has many reviews
+
+### Indices
+* id
+* host_id
+---
+
+## spot_photos
+| id | integer | primary key, not null |
+| photo_id | integer | foreign key, not null |
+| spot_id | integer | foreign key, not null |
+
+### Associations
+* Belongs to a photo
+* Belongs to a spot
+
+### Indices
+* id
+* photo_id
+* spot_id
+
+---
+## photos
+| id | integer | primary key, not null |
+| url | string | not null |
+
+### Associations
+* Has one spot through joins table `spot_photos`
+
+### Indices
+* id
+
+---
+## cohosts
+| id | integer | primary key, not null |
+| host_id | integer | foreign key, not null |
+| spot_id | integer | foreign key, not null |
+
+### Associations
+* Belongs to a user through the foreign key `host_id`
+* Belongs to a spot through the foreign key `spot_id`
+
+### Indices
+* id
+* host_id
+* spot_id
+
+---
+## bookings
+| photo | string | not null |
+| reservation_code | string | not null |
+| traveler_id | integer | foreign key, not null |
+| spot_id | integer | foreign key, not null |
+| check_in | date | not null |
+| check_out | date | not null |
+| lock_instructions | text |  |
+| address | string | not null |
+| total_cost | integer | not null |
+| directions | text | not null |
+| house_manual | text | not null |
+
+### Associations
+* Belongs to a user through the foreign key `traveler_id`
+* Belongs to a spot through the foreign key `spot_id`
+
+### Indices
+* id
+* traveler_id
+* spot_id
+
+---
+## reviews
+| id | integer | primary key, not null |
+| user_id | integer | foreign key, not null |
+| spot_id | integer | foreign key, not null |
+| accuracy | integer | not null |
+| communication | integer | not null |
+| cleanliness | integer | not null |
+| location | integer | not null |
+| check_in_process | integer | not null |
+| value | integer | not null |
+| review_description | text | not null |
+
+### Associations
+* Belongs to a user through the `user_id` foreign key
+* Belongs to a spot through the foreign key `spot_id`
+
+### Indices
+* id
+* user_id
+* spot_id
