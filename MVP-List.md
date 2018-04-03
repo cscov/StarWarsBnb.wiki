@@ -1,7 +1,8 @@
 < Home
+
 ---
 ## App Description
-A Star Wars-themed clone of the AirBnb web app.
+* A Star Wars-themed clone of the Airbnb web app.
 ---
 ## MVPs
 0. Database Seeding *-Time estimate: 1 day*
