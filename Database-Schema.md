@@ -9,13 +9,12 @@
 | password_digest | string | not null, unique |
 | session_token | string | not null |
 | first_name | string | not null |
-| city | string | not null |
+| planet | string | not null |
 | join_date | date | not null |
 | num_reviews | integer | not null |
 | num_references | integer | not null |
 | verified | boolean | |
 | bio | text | not null |
-| city | string | not null |
 | avatar | string | not null |
 | phone_number | string | not null |
 
@@ -33,7 +32,7 @@
 | host_id | integer | foreign key, not null |
 | rental_type | string | not null |
 | title | string | not null |
-| city | string | not null |
+| planet | string | not null |
 | num_guests | integer | not null |
 | num_bedrooms | integer | not null |
 | num_baths | integer | not null |
@@ -74,7 +73,7 @@
 | num_reviews | integer | not null |
 | num_stars | float | not null |
 | superhost | boolean | not null |
-| city_description | text | not null |
+| planet_description | text | not null |
 | getting_around | text | not null |
 
 ### Associations
