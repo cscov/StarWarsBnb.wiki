@@ -8,3 +8,7 @@
 | email_address | string | not null |
 | password_digest | string | not null, unique |
 | session_token | string | not null |
+
+### Associations
+* can have many bookings
+* can have many reviews
