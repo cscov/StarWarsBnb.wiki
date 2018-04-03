@@ -90,6 +90,8 @@
 ---
 
 ## spot_photos
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| :-----:|
 | id | integer | primary key, not null |
 | photo_id | integer | foreign key, not null |
 | spot_id | integer | foreign key, not null |
@@ -105,6 +107,8 @@
 
 ---
 ## photos
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| :-----:|
 | id | integer | primary key, not null |
 | url | string | not null |
 
@@ -116,6 +120,8 @@
 
 ---
 ## cohosts
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| :-----:|
 | id | integer | primary key, not null |
 | host_id | integer | foreign key, not null |
 | spot_id | integer | foreign key, not null |
@@ -131,6 +137,8 @@
 
 ---
 ## bookings
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| :-----:|
 | photo | string | not null |
 | reservation_code | string | not null |
 | traveler_id | integer | foreign key, not null |
@@ -154,6 +162,8 @@
 
 ---
 ## reviews
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| :-----:|
 | id | integer | primary key, not null |
 | user_id | integer | foreign key, not null |
 | spot_id | integer | foreign key, not null |
