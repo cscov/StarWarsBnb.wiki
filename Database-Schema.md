@@ -5,18 +5,16 @@
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| :-----:|
 | id      | integer | primary key, not null |
-| email_address | string | not null |
+| email_address | string | not null, unique |
 | password_digest | string | not null, unique |
-| session_token | string | not null |
+| session_token | string | not null, unique |
 | first_name | string | not null |
 | planet | string | not null |
-| join_date | date | not null |
-| num_reviews | integer | not null |
-| num_references | integer | not null |
-| verified | boolean | |
+| verified | boolean | not null, default: false |
 | bio | text | not null |
 | avatar | string | not null |
-| phone_number | string | not null |
+| phone_number | string | not null, unique |
+| superhost | boolean | not null, default: false |
 
 ### Associations
 * Can have many bookings
@@ -24,6 +22,8 @@
 * Can have many spots
 ### Indices
 * id
+* email_address
+* session_token
 ***
 ## spots
 | Column Name        | Data Type           | Details  |
@@ -37,45 +37,44 @@
 | num_bedrooms | integer | not null |
 | num_baths | integer | not null |
 | num_beds | integer | not null |
-| price| integer | not null |
+| daily_rate| integer | not null |
 | description | text | not null |
-| basic_amenity_category | boolean | not null |
-| wifi | boolean |not null|
-| indoor_fireplace | boolean | not null|
-| TV | boolean |not null |
-| iron | boolean | not null|
-| essentials | boolean | not null|
-| heating | boolean |not null |
-| air_conditioning | boolean |not null |
-| hot_water | boolean | not null|
-| facilities_amenity_category | boolean |not null |
-| parking | boolean |not null |
-| hot_tub | boolean | not null|
-| dining_amenity_category | boolean | not null|
-| kitchen | boolean | not null|
-| guest_access_amenity_category | boolean | not null|
-| lockbox | boolean | not null|
-| bed_bath_amenity_category | boolean | not null|
-| hangers | boolean |not null |
-| hair_dryer | boolean | not null|
-| shampoo | boolean |not null |
-| safety_amenity_category | boolean |not null |
-| fire_extinguisher | boolean | not null|
-| carbon_monoxide_detector | boolean | not null|
-| smoke_detector | boolean |not null |
-| first_aid_kit | boolean | not null|
-| not_included_amenity_category | boolean | not null|
-| washer | boolean | not null|
-| private_entrance | boolean | not null|
+| basic_amenity_category | boolean | not null, default: false  |
+| wifi | boolean |not null, default: false |
+| indoor_fireplace | boolean | not null, default: false |
+| TV | boolean |not null, default: false  |
+| iron | boolean | not null, default: false |
+| essentials | boolean | not null, default: false |
+| heating | boolean |not null, default: false  |
+| air_conditioning | boolean |not null, default: false  |
+| hot_water | boolean | not null, default: false |
+| facilities_amenity_category | boolean |not null, default: false  |
+| parking | boolean |not null, default: false  |
+| hot_tub | boolean | not null, default: false |
+| dining_amenity_category | boolean | not null, default: false |
+| kitchen | boolean | not null, default: false |
+| guest_access_amenity_category | boolean | not null, default: false |
+| lockbox | boolean | not null, default: false |
+| bed_bath_amenity_category | boolean | not null, default: false |
+| hangers | boolean |not null, default: false  |
+| hair_dryer | boolean | not null, default: false |
+| shampoo | boolean |not null, default: false  |
+| safety_amenity_category | boolean |not null, default: false  |
+| fire_extinguisher | boolean | not null, default: false |
+| carbon_monoxide_detector | boolean | not null, default: false |
+| smoke_detector | boolean |not null, default: false  |
+| first_aid_kit | boolean | not null, default: false |
+| not_included_amenity_category | boolean | not null, default: false |
+| washer | boolean | not null, default: false |
+| private_entrance | boolean | not null, default: false |
 | sleeping_arrangements | string | not null |
 | house_rules | text| not null |
 | cancellation_policy | text | not null |
-| num_reviews | integer | not null |
-| num_stars | float | not null |
-| superhost | boolean | not null |
-| planet_description | text | not null |
 | getting_around | text | not null |
 | address | string | not null |
+| directions | text | not null |
+| house_manual | text | not null |
+| lock_instructions | text |  |
 
 ### Associations
 * Belongs to a host through the foreign key `host_id`
@@ -95,6 +94,7 @@
 | id | integer | primary key, not null |
 | photo_id | integer | foreign key, not null |
 | spot_id | integer | foreign key, not null |
+
 
 ### Associations
 * Belongs to a photo
@@ -119,36 +119,17 @@
 * id
 
 ---
-## cohosts
-| Column Name        | Data Type           | Details  |
-| ------------- |:-------------:| :-----:|
-| id | integer | primary key, not null |
-| host_id | integer | foreign key, not null |
-| spot_id | integer | foreign key, not null |
-
-### Associations
-* Belongs to a user through the foreign key `host_id`
-* Belongs to a spot through the foreign key `spot_id`
-
-### Indices
-* id
-* host_id
-* spot_id
-
----
 ## bookings
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| :-----:|
-| photo | string | not null |
+| id | integer | primary key, not null |
 | reservation_code | string | not null |
 | traveler_id | integer | foreign key, not null |
 | spot_id | integer | foreign key, not null |
-| check_in | date | not null |
-| check_out | date | not null |
-| lock_instructions | text |  |
+| check_in | datetime | not null |
+| check_out | datetime | not null |
 | total_cost | integer | not null |
-| directions | text | not null |
-| house_manual | text | not null |
+
 
 ### Associations
 * Belongs to a user through the foreign key `traveler_id`
