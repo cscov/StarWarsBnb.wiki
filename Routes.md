@@ -1,50 +1,39 @@
-## Back-End Routes
+### HTML
+* `GET / StaticPagesController#root`
+---
+
+## API Endpoints
 ### Users
-* Create `api/users`
+*  `POST api/users` sign up
 
 ### Session
-* Create `api/session`
-* New `api/session/new`
-* Destroy `api/session`
+* `POST api/session` log in
+* `DELETE api/session` log out
 
 ### Spots
-* Index `api/spots`
-* Show `api/spots/:id`
+* `GET api/spots` renders the list of all spots
+* `GET api/spots/:id` displays a specific spot
   * **Reviews** (nested under Spots - show)
-    * Show `api/spots/:id/reviews`
-  * **Bookings** - Create `api/spots/:id/bookings`
+    * `GET api/spots/:id/reviews` displays a list of all reviews for a specific spot
+  * **Bookings** - `POST api/spots/:id/bookings` creates a booking for a specific spot
 
 ### Bookings
-* Show `api/bookings/:id`
-* Edit `api/bookings:id/edit`
-* Update `api/bookings/:id`
-* Destroy `api/bookings`
+* `GET api/bookings/:id` displays a booking for an authenticated user
+* `PATCH api/bookings:id` allows an authenticated user to make changes to a specific booking
+* `DELETE api/bookings` cancel a booking
 
 ### Search
-* Show `api/search`
-
-### Root
-* static page -   `/`
+* `GET api/search` display search results
 
 ---
 
 ## Front-End Routes
-### Users
-* Create `/signup`
-
-### Session
-* New `/login`
-
-### Spots
-* Index `starwarsbnb.com/`
-* Show `/rooms/:id`
-  * **Reviews** (nested under Spots - show)
-    * Show `/rooms/:id/reviews`
-
-
-### Bookings
-* Show `trips/:id`
-* Edit `trips/:id/edit`
-
-### Search
-* Show `/search`
+* `/` splash page
+* `/signup`
+* `/login`
+* `/rooms` display all spots
+* `/rooms/:id` spot show
+* `/rooms/:id/reviews` display reviews for a spot
+* `trips/:id` display booking
+* `trips/:id/edit` edit a booking
+* `/search` search results
