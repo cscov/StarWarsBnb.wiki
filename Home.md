@@ -1,6 +1,6 @@
 Welcome to the StarWarsBnb wiki!
 
- [Link to the live site (doesn't work yet)]
+ [Link to the live site](https://starwarsbnb.herokuapp.com/)
 
 ## Wiki Links
 * [MVP List](https://github.com/cscov/StarWarsBnb/wiki/MVP-List)
