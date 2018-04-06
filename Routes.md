@@ -19,8 +19,9 @@
 
 ### Bookings
 * `GET api/bookings/:id` displays a booking for an authenticated user
+* `POST api/bookings` add a booking
 * `PATCH api/bookings/:id` allows an authenticated user to make changes to a specific booking
-* `DELETE api/bookings` cancel a booking
+* `DELETE api/bookings:id` cancel a booking
 
 ### Search
 * `GET api/search` display search results
