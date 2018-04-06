@@ -8,28 +8,31 @@
     * MainPage (all other Components are rendered inside here)
     * Footer
 
-![general structure](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/general.png)
+![general structure](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/v3/general.png)
 
 ## Nav Bar
 * Nav Bar
+  * Route: `/`
   * Components:
-    * SessionButtonsContainer + SessionButtons
+    * `SessionButtonsContainer + SessionButtons`
       * State: `session`
 
 ![nav bar](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/v3/nav_bar.png)
 
 ## Session Form
-* SessionFormContainer
-  *  SessionModal
+* Route: `/`
+* Components:
+  * `SessionFormContainer`
+    *  `SessionModal`
 
 ![session form](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/v3/sessionform.png)
 
 ## Spots
-* SpotsIndexContainer  +  SpotsIndex (can be reused!)
+* `SpotsIndexContainer  +  SpotsIndex (can be reused!)`
   * Route: `/#/rooms`
   * State: spots
   * Components:
-      * SpotsIndexItemContainer + SpotsIndexItem
+      * `SpotsIndexItemContainer + SpotsIndexItem`
         * State: `spots[:id]`
 
 ![spots - high level](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/v3/spots.png)
@@ -41,12 +44,12 @@
 * Spots Show page - high level
   * Route: `/#/rooms/:id`
   * Components:
-    * Spot Details Container and Component
-      * Booking Form Container and Component
-      * Reviews Index Container and Component
+    * `Spot Details Container and Component`
+      * `Booking Form Container and Component`
+      * `Reviews Index Container and Component`
         * Route: `/#/rooms/:id/reviews`
-        * Reviews Index Item
-          * User Info
+        * `Reviews Index Item`
+          * `User Info`
           * State: `users, reviews`
 
 ![spot show page](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/v3/spot_show.png)
@@ -64,9 +67,9 @@
 
 ## Bookings
 * Booking Show page - high level
-  * Route: `/#/trips`
+  * Route: `/#/trips/:id`, `/#/trips/:id/edit`
   * Components:
-    * Booking - Host Info Container and Component
+    * `Booking - Host Info Container and Component`
       * State: `bookings, users, spots`
 
 ![Booking show](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/v3/booking_show.png)
@@ -77,9 +80,9 @@
 * Spots Search - high level
   * Route: `/#/search`
   * Components:
-    * Search Form Container and Component
-      * Predictive Search Functionality
-      * Recent Searches Container and Component
+    * `Search Form Container and Component`
+      * `Predictive Search Functionality`
+      * `Recent Searches Container and Component`
       * State: `spots`
 
 ![spots search - high level](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/v3/spots_search.png)
