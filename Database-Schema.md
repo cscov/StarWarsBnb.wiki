@@ -17,9 +17,11 @@
 | `superhost` | boolean | not null, default: false |
 
 ### Associations
-* Can have many `bookings`
+* Can have many `trips` through the `bookings` foreign key `traveler_id`
 * Can have many `reviews`
 * Can have many `spots`
+* Can have many `bookings` through the `spot` they host
+
 ### Indices
 * `id`
 * `email_address`
@@ -75,11 +77,13 @@
 | `directions` | text | not null |
 | `house_manual` | text | not null |
 | `lock_instructions` | text |  |
+| `num_reviews` | integer | not null |
 
 ### Associations
 * Belongs to a `host` through the foreign key `host_id`
+* Has many `spot_photos` through the `spot_photos` foreign key `spot_id`
 * Has many `photos` through spot_photos table
-* Has many `bookings`
+* Has many `bookings` through the `bookings` foreign key `spot_id`
 * Has many `reviews`
 
 ### Indices
@@ -128,11 +132,13 @@
 | `check_in` | datetime | not null |
 | `check_out` | datetime | not null |
 | `total_cost` | integer | not null |
+| `num_guests` | integer | not null |
 
 
 ### Associations
-* Belongs to a `user` through the foreign key `traveler_id`
+* Belongs to a `traveler` through the foreign key `traveler_id`
 * Belongs to a `spot` through the foreign key `spot_id`
+* Has one `host` through the `spot` association
 
 ### Indices
 * `id`
