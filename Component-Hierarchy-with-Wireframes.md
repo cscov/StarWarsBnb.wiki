@@ -20,7 +20,7 @@
 ![nav bar](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/v3/nav_bar.png)
 
 ## Session Form
-* Route: `/`
+* Route: `/signup`, `/login`
 * Components:
   * `SessionFormContainer`
     *  `SessionModal`
@@ -32,7 +32,7 @@
   * Route: `/#/rooms`
   * State: spots
   * Components:
-      * `SpotsIndexItemContainer + SpotsIndexItem`
+      * `SpotsIndexContainer + SpotsIndex + SpotsIndexItem`
         * State: `spots[:id]`
 
 ![spots - high level](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/v3/spots.png)
@@ -82,7 +82,7 @@
   * Components:
     * `Search Form Container and Component`
       * `Predictive Search Functionality`
-      * `Recent Searches Container and Component`
+      * filter by availability
       * State: `spots`
 
 ![spots search - high level](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/v3/spots_search.png)
@@ -90,5 +90,3 @@
 ![search form](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/v3/search_form.png)
 
 ![predictive search](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/v3/spots_search_-_predictive.png)
-
-![recent searches](https://github.com/cscov/StarWarsBnb/blob/master/wireframes/v3/recent_searches.png)
