@@ -8,19 +8,22 @@
             id: 1,
             firstName: "Luke",
             avatar: "imgURLt4t4",
-            superhost: false
+            superhost: false,
+            phoneNumber: "(123) 456-7890"
           }
           2: {
             id: 2,
             firstName: "Leia",
             avatar: "imgURLkjd4",
-            superhost: false
+            superhost: false,
+            phoneNumber: "(123) 456-7890"
           }
           3: {
             id: 3,
             firstName: "Obi-wan",
             avatar: "imgURLdkh1",
-            superhost: false
+            superhost: false,
+            phoneNumber: "(123) 456-7890"
           }
         }
         spots: {
@@ -71,7 +74,8 @@
             address: "1 Sarlacc Lane, Mos Eisley, Tatooine",
             directions: "Head west from the Mos Eisley space port, and you will eventually run into our property.",
             houseManual: "Please just do your dishes and take your shoes off in the house.",
-            lockInstructions: "The door code is 1234."
+            lockInstructions: "The door code is 1234.",
+            numReviews: 77
           }
         },
         spot_photos: {
@@ -95,7 +99,8 @@
             spotId: 1,
             checkIn: 4/10/2018 400PM,
             checkOut: 4/12/2018 1100AM,
-            totalCost: 250
+            totalCost: 250,
+            numGuests: 2
           }
         },
         reviews: {
